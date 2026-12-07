@@ -14,3 +14,5 @@ git status --short --branch
 ```
 
 `git status` menampilkan branch aktif dan file yang berubah.
+
+Lanjutkan ke [panduan pull request](pull-request.md).
