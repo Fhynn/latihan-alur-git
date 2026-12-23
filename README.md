@@ -1,6 +1,6 @@
-# Latihan Alur Git
+# Git Workflow Practice with PowerShell
 
-Repo latihan untuk mencoba alur branch, commit, push, dan pull request dengan PowerShell.
+Latihan Git dengan PowerShell, mulai dari membuat branch dan commit hingga mengirim perubahan ke GitHub melalui pull request.
 
 ## Mulai latihan
 
